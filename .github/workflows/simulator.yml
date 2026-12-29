@@ -5,7 +5,7 @@ permissions:
   contents: read
 jobs:
   counter:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 14
     steps:
       - name: Check out the public sample
